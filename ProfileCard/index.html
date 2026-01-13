@@ -1,0 +1,43 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Interactive Profile Card</title>
+    <style>
+        .box{
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="name">Name:</div>
+    <div class="branch">Branch:</div>
+    <div class="course">
+        Skills:
+        <button type="button" id="btn">Show</button>
+
+        <ul id="skills" class="box">
+            <li> HTML</li>
+            <li> CSS </li>
+            <li> JavaScript </li>
+        </ul>
+
+    </div>
+
+    <script>
+        document.getElementById("btn").addEventListener("click", function () {
+            let b = document.getElementById('skills');
+            if (b.style.display === "none") {
+                b.style.display = "block";
+                document.getElementById("btn").innerText = "Hide";
+            } else {
+                b.style.display = "none";
+                document.getElementById("btn").innerText = "Show";
+            }
+        })
+    </script>
+</body>
+
+</html>
